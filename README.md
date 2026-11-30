@@ -6,6 +6,20 @@ A dashboard of visitor numbers for Arches National Park, from 1929 to the latest
 - **Backend:** FastAPI, SQLAlchemy 2, pandas, SQLite
 - **AI (optional):** Ollama running Mistral locally
 
+## Screenshots
+
+![Annual visitation chart with an AI explanation below it, marked "Every number checked against the data"](docs/screenshots/ai-insights.jpg)
+
+*The annual trends chart and its AI explanation. Each number the model writes is checked against the data before the explanation is shown ([how](#how-explanations-are-checked)).*
+
+<table>
+  <tr>
+    <td width="33%"><a href="docs/screenshots/overview.jpg"><img src="docs/screenshots/overview.jpg" alt="Overview tab: total visitors, 10-year average, biggest growth and decline years, and the annual chart"></a><br><sub><b>Overview:</b> headline numbers and yearly totals since 1929</sub></td>
+    <td width="33%"><a href="docs/screenshots/heatmap.jpg"><img src="docs/screenshots/heatmap.jpg" alt="Monthly heatmap of visitors for every month of every year"></a><br><sub><b>Monthly heatmap:</b> every month of every year, colored by visitors</sub></td>
+    <td width="33%"><a href="docs/screenshots/latest-year.jpg"><img src="docs/screenshots/latest-year.jpg" alt="2025 stats tab: annual summary, month details and a visitors-by-month chart"></a><br><sub><b>Latest year:</b> annual summary, month details and an explained chart</sub></td>
+  </tr>
+</table>
+
 ## What's on the dashboard
 
 | Tab | Shows |
