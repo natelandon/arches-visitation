@@ -6,6 +6,8 @@ A dashboard of visitor numbers for Arches National Park, from 1929 to the latest
 - **Backend:** FastAPI, SQLAlchemy 2, pandas, SQLite
 - **AI (optional):** Ollama running Mistral locally
 
+**Live demo:** [arches-visitation-nate-landons-projects.vercel.app](https://arches-visitation-nate-landons-projects.vercel.app). It's a read-only snapshot with cached AI explanations (see [Hosting on Vercel](#hosting-on-vercel)).
+
 ## Screenshots
 
 ![Annual visitation chart with an AI explanation below it, marked "Every number checked against the data"](docs/screenshots/ai-insights.jpg)
