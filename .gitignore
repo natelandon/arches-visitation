@@ -47,3 +47,8 @@ TYPESCRIPT_MIGRATION.md
 # Test outputs
 frontend/test-results/
 
+
+# Local environments and deploy config
+.venv/
+.vercel/
+.claude/
